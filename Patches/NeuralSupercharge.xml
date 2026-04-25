@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+	<Operation Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/HediffDef[defName="NeuralSupercharge"]/stages/li/hungerRateFactorOffset</xpath>
+			</li>
+
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/HediffDef[defName="NeuralSupercharge"]/stages/li</xpath>
+				<value>
+					<hungerRateFactor>1.2</hungerRateFactor>
+				</value>
+			</li>
+		</operations>
+	</Operation>
+</Patch>

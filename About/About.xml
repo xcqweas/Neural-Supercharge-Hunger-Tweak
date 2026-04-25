@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Neural Supercharge Hunger Tweak</name>
+    <author>xcqweas</author>
+    <packageId>xcqweas.NeuralSuperchargeHungerTweak</packageId>
+    <supportedVersions>
+        <li>1.5</li>
+    </supportedVersions>
+    <modDependencies>
+        <li>
+            <packageId>ludeon.rimworld.ideology</packageId>
+            <displayName>Ideology</displayName>
+        </li>
+    </modDependencies>
+        <description>This simple patch changes the way neural supercharge affect pawns' hunger rate, making it more useful when pawns have nuclear stomach or similar implants.</description>
+</ModMetaData>
